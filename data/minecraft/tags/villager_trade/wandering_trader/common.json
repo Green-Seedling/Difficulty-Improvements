@@ -1,0 +1,12 @@
+{
+    "replace": false,
+    "values": [
+        "better_difficulty:wandering_trader/emerald_experience_bottle",
+        "better_difficulty:wandering_trader/emerald_glistering_melon_slice",
+        "better_difficulty:wandering_trader/emerald_glow_berries",
+        "better_difficulty:wandering_trader/emerald_golden_apple",
+        "better_difficulty:wandering_trader/emerald_golden_carrot",
+        "better_difficulty:wandering_trader/emerald_melon",
+        "better_difficulty:wandering_trader/emerald_sweet_berries"
+    ]
+}

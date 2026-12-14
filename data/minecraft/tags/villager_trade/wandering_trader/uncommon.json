@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+        "better_difficulty:wandering_trader/emerald_enchanted_golden_apple",
+        "better_difficulty:wandering_trader/emerald_raw_copper_block",
+        "better_difficulty:wandering_trader/emerald_raw_iron_block"
+    ]
+}

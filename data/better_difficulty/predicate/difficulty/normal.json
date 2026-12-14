@@ -5,7 +5,5 @@
         "storage": "better_difficulty:",
         "path": "Current"
     },
-    "test": {
-        "min": 2
-    }
+    "test": 2
 }

@@ -7,8 +7,8 @@
 # タグとの照合
     execute if data storage better_difficulty: temp.current_list.tag run function better_difficulty:entities/asset/waypoint/check_tag with storage better_difficulty: temp.current_list
 
-# IDまたはタグが合致したら実行
-    execute if score #Re_Difficulty.ConditionValue Re_Difficulty.Global >= #Re_Difficulty.ConditionRange Re_Difficulty.Global run return run function better_difficulty:entities/asset/waypoint/apply with storage better_difficulty: temp.current_list
+# IDまたはタグが合致した且つ前より要素数が多かった場合実行
+    execute if score #Re_Difficulty.ConditionValue Re_Difficulty.Global >= #Re_Difficulty.ConditionRange Re_Difficulty.Global if score #Re_Difficulty.ConditionTest Re_Difficulty.Global < #Re_Difficulty.ConditionRange Re_Difficulty.Global run function better_difficulty:entities/asset/waypoint/replace
 
 # 先頭のリストを削除
     data remove storage better_difficulty: temp.custom_option[0]
@@ -19,3 +19,9 @@
 
 # リストが残っていたら実行
     execute if data storage better_difficulty: temp.custom_option[0] run return run function better_difficulty:entities/asset/waypoint/loop
+
+# ウェイポイントを設定する
+    execute if data storage better_difficulty: temp.test run function better_difficulty:entities/asset/waypoint/apply with storage better_difficulty: temp.test
+
+# リセット
+    scoreboard players reset #Re_Difficulty.ConditionTest

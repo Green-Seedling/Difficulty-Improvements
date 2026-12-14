@@ -17,6 +17,10 @@
             "required": false
         },
         {
+            "id": "#better_difficulty:modded/hunters_return/hostile_mobs",
+            "required": false
+        },
+        {
             "id": "#better_difficulty:modded/illagerinvasion/hostile_mobs",
             "required": false
         },

@@ -1,0 +1,42 @@
+{
+  "amount": {
+    "type": "minecraft:number_dispatcher",
+    "default": 2,
+    "cases": [
+      {
+        "condition": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:storage",
+            "storage": "better_difficulty:",
+            "path": "Current"
+          },
+          "test": {
+            "min": 3
+          }
+        },
+        "value": 3
+      },
+      {
+        "condition": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:storage",
+            "storage": "better_difficulty:",
+            "path": "Current"
+          },
+          "test": {
+            "min": 2
+          }
+        },
+        "value": {
+          "type": "minecraft:uniform",
+          "min": 2,
+          "max": 3
+        }
+      }
+    ]
+  },
+  "random_sequence": "minecraft:trade_set/wandering_trader/uncommon",
+  "trades": "#minecraft:wandering_trader/uncommon"
+}

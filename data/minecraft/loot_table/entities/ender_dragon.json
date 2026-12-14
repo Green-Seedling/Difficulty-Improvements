@@ -9,7 +9,7 @@
                     "value": "better_difficulty:trophies/ender_dragon"
                 }
             ],
-            "condition": "better_difficulty:difficulty/hard"
+            "condition": "better_difficulty:difficulty/higher/hard"
         }
     ],
     "random_sequence": "minecraft:entities/ender_dragon"

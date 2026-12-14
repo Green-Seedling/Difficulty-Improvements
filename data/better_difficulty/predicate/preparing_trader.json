@@ -1,8 +1,0 @@
-{
-    "type": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-        "minecraft:entity_type": "minecraft:wandering_trader",
-        "minecraft:nbt": "{Tags:[\"Re_Difficulty.PrepareOffer\"],Offers:{}}"
-    }
-}
